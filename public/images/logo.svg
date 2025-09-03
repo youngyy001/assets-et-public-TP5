@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Globe -->
+  <circle cx="200" cy="150" r="80" fill="#4FC3F7" stroke="#004D40" stroke-width="6"/>
+  
+  <!-- Continents simplifiés -->
+  <path d="M170 120c25 10 20 35 40 35s15-35-20-40z" fill="#81C784"/>
+  <path d="M220 160c18 0 30 12 28 25s-15 18-25 18c-18 0-25-12-22-22s6-18 19-21z" fill="#81C784"/>
+  
+  <!-- Avion stylisé (minimaliste) -->
+  <path d="M120 130 L280 170 L220 190 L230 210 L200 200 L190 220 Z" 
+        fill="#FF9800" stroke="#004D40" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="280" cy="170" r="6" fill="#004D40"/> <!-- nez de l'avion -->
+  
+  <!-- Palmier tronc -->
+  <path d="M270 190c0 25-8 50-8 70h-12c0-20 0-45-8-70z" fill="#004D40"/>
+  
+  <!-- Palmier feuilles -->
+  <path d="M250 180c12-12 25-12 35 0-12 6-23 6-35 0zM250 160c18-6 30 0 35 18-12-6-23-6-35-18zM250 200c18 6 30 0 35-18-12 6-23 6-35 18z" fill="#004D40"/>
+  
+  <!-- Île -->
+  <ellipse cx="270" cy="260" rx="45" ry="18" fill="#FFB74D"/>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "build/app.css": "/build/app.css",
+  "build/app.js": "/build/app.js",
+  "build/admin.css": "/build/admin.css",
+  "build/admin.js": "/build/admin.js",
+  "build/runtime.js": "/build/runtime.js",
+  "build/vendors-node_modules_core-js_modules_es_array_for-each_js-node_modules_core-js_modules_es_err-610f64.js": "/build/vendors-node_modules_core-js_modules_es_array_for-each_js-node_modules_core-js_modules_es_err-610f64.js",
+  "build/vendors-node_modules_core-js_modules_es_date_to-string_js-node_modules_core-js_modules_es_reg-581822.js": "/build/vendors-node_modules_core-js_modules_es_date_to-string_js-node_modules_core-js_modules_es_reg-581822.js",
+  "build/images/citys.png": "/build/images/citys.5990c9f1.png",
+  "build/images/9782723478892-T.jpg": "/build/images/9782723478892-T.c359b540.jpg",
+  "build/images/2738670.jpg": "/build/images/2738670.4b89cef2.jpg",
+  "build/images/9782344020685-001-T.jpeg": "/build/images/9782344020685-001-T.c40923f3.jpeg"
+}

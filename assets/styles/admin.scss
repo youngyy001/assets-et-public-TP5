@@ -1,0 +1,114 @@
+:root{
+    --bg: #0b0b13;
+    --panel: #141424;
+    --panel-2: #1c1c2f;
+    --text: #f5f6ff;
+    --muted: #b7b8cc;
+
+    --fuchsia: #ff2d95;
+    --fuchsia-2: #c5147a;
+    --accent: #7a5cff;
+
+    --danger: #ff5c77;
+    --ok: #3fe08f;
+
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+*{ box-sizing: border-box; }
+html,body{ height: 100%; }
+body.admin{
+    margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+    background: radial-gradient(900px 400px at 80% -10%, rgba(255,45,149,.16), transparent 60%),
+    radial-gradient(700px 380px at 10% -10%, rgba(122,92,255,.12), transparent 60%),
+    var(--bg);
+    color: var(--text); display: grid; grid-template-columns: 260px 1fr;
+}
+
+/* Sidebar */
+.admin-sidebar{
+    position: sticky; top: 0; height: 100vh; padding: 18px 14px; background: linear-gradient(180deg,var(--panel),var(--panel-2));
+    border-right: 1px solid rgba(255,255,255,.06);
+}
+.admin-sidebar .brand{
+    display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .3px; padding: 8px 6px; margin-bottom: 10px;
+}
+.admin-sidebar nav{ display: grid; gap: 6px; margin-top: 8px; }
+.admin-sidebar a{
+    display: block; padding: 10px 12px; border-radius: 10px; color: #eaeaff; text-decoration: none;
+}
+.admin-sidebar a:hover{ background: rgba(255,255,255,.05); }
+.admin-sidebar a.active{ background: linear-gradient(135deg, var(--fuchsia), var(--accent)); color: #0b0b13; font-weight: 800; }
+
+/* Content */
+.admin-content{ min-height: 100vh; display: grid; grid-template-rows: auto 1fr; }
+.admin-topbar{
+    display: flex; align-items: center; justify-content: space-between; padding: 16px 22px; border-bottom: 1px solid rgba(255,255,255,.06);
+    background: rgba(20,20,36,.4); backdrop-filter: blur(8px);
+}
+.admin-topbar h1{ margin: 0; font-size: 1.2rem; }
+.admin-body{ padding: 18px 22px; }
+
+.grid-3{ display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+@media (max-width: 1100px){ .grid-3{ grid-template-columns: 1fr; } }
+
+.card{
+    background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+    border: 1px solid rgba(255,255,255,.06); border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 16px;
+}
+.kpi h3{ margin: 0 0 8px; }
+.kpi p{ color: var(--muted); margin: 0 0 14px; }
+
+.toolbar{ display: flex; justify-content: flex-end; margin-bottom: 12px; }
+
+.btn{
+    display: inline-block; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,.12);
+    color: var(--text); background: rgba(255,255,255,.03); text-decoration: none; cursor: pointer;
+}
+.btn:hover{ background: rgba(255,255,255,.08); }
+.btn.primary{ background: linear-gradient(135deg, var(--fuchsia), var(--accent)); color: #0b0b13; border-color: transparent; font-weight: 800; }
+.btn.secondary{ background: rgba(255,45,149,.12); border-color: rgba(255,45,149,.35); }
+.btn.subtle{ background: rgba(255,255,255,.05); }
+.btn.danger{ background: rgba(255,92,119,.16); border-color: rgba(255,92,119,.5); color: #ffdbe2; }
+
+.alert{
+    padding: 10px 12px; border-radius: 10px; margin-bottom: 12px;
+    background: rgba(63,224,143,.12); border: 1px solid rgba(63,224,143,.5);
+}
+.alert.hide{ opacity: 0; transform: translateY(-6px); transition: all .3s ease; }
+
+.table{
+    width: 100%; border-collapse: collapse; background: rgba(255,255,255,.02); border: 1px solid rgba(255,255,255,.06);
+    border-radius: var(--radius); overflow: hidden;
+}
+.table th, .table td{ padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.06); }
+.table thead th{ background: rgba(255,255,255,.04); text-align: left; }
+.table .actions{ display: flex; gap: 8px; }
+
+.form-card{ @extend .card; max-width: 980px; }
+.form-actions{ margin-top: 14px; display: flex; gap: 10px; }
+
+.collection{ display: grid; gap: 12px; margin-bottom: 10px; }
+.collection-item{
+    border: 1px dashed rgba(255,255,255,.18); padding: 12px; border-radius: 12px;
+    background: rgba(255,255,255,.03);
+}
+.thumb{ width: 120px; height: 120px; border-radius: 8px; object-fit: cover; border: 1px solid rgba(255,255,255,.12); margin-top: 8px; }
+
+/* Forms (Twig default) */
+form .form-group, form .form-row, form div{
+    /* minimal reset for Symfony form rows */
+}
+label{ display: block; margin-bottom: 6px; font-weight: 600; }
+input[type="text"], input[type="number"], input[type="email"], textarea, select, input[type="file"]{
+    width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.16);
+    background: rgba(255,255,255,.04); color: var(--text);
+}
+input::file-selector-button{
+    border: 1px solid rgba(255,255,255,.16); padding: 8px 10px; border-radius: 8px; background: rgba(255,255,255,.06); color: var(--text); margin-right: 10px;
+}
+.help-text{ color: var(--muted); font-size: .9rem; }
+
+
